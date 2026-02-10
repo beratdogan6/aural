@@ -1,0 +1,11 @@
+[package]
+name = "aural"
+version = "0.1.0"
+edition = "2024"
+description = "A fast keyboard-driven launcher for Linux apps and files"
+license = "MIT"
+readme = "README.md"
+
+[dependencies]
+eframe = "0.30"
+image = { version = "0.25", default-features = false, features = ["png", "jpeg"] }
